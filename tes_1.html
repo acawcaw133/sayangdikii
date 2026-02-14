@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You 💗</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:Arial, sans-serif;
+  background:linear-gradient(135deg,#ffd6e7,#ffeef6);
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+  width:300px;
+  animation:fade .5s;
+}
+
+button{
+  margin:10px;
+  padding:10px 18px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:15px;
+}
+
+.pink{background:#ff8fb1;color:white;}
+.green{background:#5fd1c4;color:white;}
+
+.hidden{display:none;}
+
+@keyframes fade{
+  from{opacity:0; transform:scale(.9);}
+  to{opacity:1; transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You 💗</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:Arial, sans-serif;
+  background:linear-gradient(135deg,#ffd6e7,#ffeef6);
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+  width:300px;
+  animation:fade .5s;
+}
+
+button{
+  margin:10px;
+  padding:10px 18px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:15px;
+}
+
+.pink{background:#ff8fb1;color:white;}
+.green{background:#5fd1c4;color:white;}
+
+.hidden{display:none;}
+
+@keyframes fade{
+  from{opacity:0; transform:scale(.9);}
+  to{opacity:1; transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- halaman 1 -->
+<div class="card" id="start">
+  <h2>Happy Valentine's Day</h2>
+  <p>for you 💗</p>
+  <button class="pink" onclick="next()">Next</button>
+</div>
+
+<!-- halaman 2 -->
+<div class="card hidden" id="question">
+  <p>Mau buka pesannya?</p>
+  <button class="pink" onclick="openGift()">Open it</button>
+  <button class="green" onclick="nope()">No</button>
+</div>
+
+<!-- kalau pilih no -->
+<div class="card hidden" id="cry">
+  <h3>Yahh… coba lagi dong 🥺</h3>
+  <button class="pink" onclick="back()">Again</button>
+</div>
+
+<!-- pesan utama -->
+<div class="card hidden" id="gift">
+  <h2>Hi kamu 💗</h2>
+  <p>
+    aku seneng bisa kenal kamu.  
+    ngobrol sama kamu selalu bikin hari aku lebih enak.  
+    makasih ya udah ada.
+  </p>
+</div>
+
+<script>
+function next(){
+  start.classList.add("hidden")
+  question.classList.remove("hidden")
+}
+
+function openGift(){
+  question.classList.add("hidden")
+  gift.classList.remove("hidden")
+}
+
+function nope(){
+  question.classList.add("hidden")
+  cry.classList.remove("hidden")
+}
+
+function back(){
+  cry.classList.add("hidden")
+  question.classList.remove("hidden")
+}
+</script>
+
+</body>
+</html>
+<!-- pesan utama -->
+<div class="card hidden" id="gift">
+  <h2>Hi kamu 💗</h2>
+  <p>
+    aku seneng bisa kenal kamu.  
+    ngobrol sama kamu selalu bikin hari aku lebih enak.  
+    makasih ya udah ada.
+  </p>
+</div>
+
+<script>
+function next(){
+  start.classList.add("hidden")
+  question.classList.remove("hidden")
+}
+
+function openGift(){
+  question.classList.add("hidden")
+  gift.classList.remove("hidden")
+}
+
+function nope(){
+  question.classList.add("hidden")
+  cry.classList.remove("hidden")
+}
+
+function back(){
+  cry.classList.add("hidden")
+  question.classList.remove("hidden")
+}
+</script>
+
+</body>
+</html>
